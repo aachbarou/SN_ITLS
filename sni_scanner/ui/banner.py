@@ -42,10 +42,11 @@ def print_banner(console, *, no_color: bool = False) -> None:
         style="bold white",
         justify="center",
     )
+    powered = Text("powered by aachbaro__plx", style="bold green", justify="center")
     details = Text(justify="center")
     details.append(f"Version: {VERSION}\n", style="label")
     details.append(f"Platform: {_platform_name()}\n", style="muted")
     details.append(f"Python: {sys.version.split()[0]}\n", style="muted")
     details.append("\nAuthorized Security Testing Only", style="warning")
-    body = Group(art, Text(""), title, divider, tagline, Text(""), details)
+    body = Group(art, Text(""), title, divider, tagline, Text(""), powered, Text(""), details)
     console.print(Panel(body, border_style="brand" if not no_color else "white", padding=(0, 2)))

@@ -8,7 +8,12 @@ version = "2.0.0"
 description = "Network connectivity and CDN intelligence toolkit"
 readme = "README.md"
 requires-python = ">=3.10"
+authors = [{ name = "aachbaro__plx" }]
 dependencies = ["dnspython>=2.6,<3", "rich>=13.7,<15"]
+
+[project.urls]
+Homepage = "https://github.com/aachbarou/SN_ITLS"
+Repository = "https://github.com/aachbarou/SN_ITLS"
 
 [project.optional-dependencies]
 test = ["pytest>=8,<9"]

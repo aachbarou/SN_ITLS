@@ -1,8 +1,8 @@
-# SNI Scanner
+# SN_ITLS — SNI Scanner
 
-SNI Scanner is a network connectivity and CDN intelligence toolkit for DNS,
-TCP, TLS/SNI, HTTP, ASN, Cloudflare, passive hostname discovery, and
-Maroc Telecom `*6` diagnostics.
+**SN_ITLS** is a network connectivity and CDN intelligence toolkit for DNS,
+TCP, TLS/SNI, HTTP, ASN, Cloudflare, passive hostname discovery, and Maroc
+Telecom `*6` diagnostics. It is authored and maintained by **aachbaro__plx**.
 
 Version 2 keeps the original Bash scanner (`sni-scanner.sh`) and its CLI intact,
 and adds a modular Python implementation under `sni_scanner/` with the
@@ -13,6 +13,26 @@ and adds a modular Python implementation under `sni_scanner/` with the
 > ordinary DNS lookups, TCP connection attempts, TLS handshakes, and HTTP
 > requests. It does not tunnel traffic, spoof SNI to bypass restrictions, or
 > implement proxy functionality.
+
+> **Project:** [SN_ITLS on GitHub](https://github.com/aachbarou/SN_ITLS)  
+> **Author:** aachbaro__plx  
+> **Authorship record:** [CERTIFICATE.md](CERTIFICATE.md)
+
+## Certificate of Authorship
+
+The repository includes a recorded certificate of authorship documenting the
+original work, maintenance, and project scope of **aachbaro__plx**:
+
+| Field | Details |
+|---|---|
+| Project | SN_ITLS — SNI Scanner |
+| Author / maintainer | aachbaro__plx |
+| Repository | <https://github.com/aachbarou/SN_ITLS> |
+| Version | 2.0.0 |
+| Certificate | [CERTIFICATE.md](CERTIFICATE.md) |
+
+The certificate is an authorship record maintained with the project. It does
+not represent third-party accreditation or legal registration.
 
 ## Features
 
@@ -71,6 +91,7 @@ sni_scanner/
 sni-scanner.sh                 preserved legacy Bash scanner
 tests/                         unit and gated integration tests
 examples/                      real generated JSON and HTML reports
+CERTIFICATE.md                 recorded certificate of authorship
 ```
 
 ## Installation on Debian / WSL
@@ -79,7 +100,7 @@ examples/                      real generated JSON and HTML reports
 sudo apt update
 sudo apt install -y python3 python3-venv python3-pip git dnsutils openssl curl netcat-openbsd
 
-cd /home/plx/hc/sni-scanner
+cd /home/plx/hc/SN_ITLS
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade pip
@@ -189,6 +210,8 @@ TCP           RUNNING
 TLS           WAITING
 HTTP          WAITING
 CDN           WAITING
+
+powered by aachbaro__plx
 
 LIVE EVENTS
 13:55:19  DNS      A 104.20.23.154 (TTL 231, 92.1 ms)

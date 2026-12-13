@@ -33,6 +33,7 @@ def test_banner_uses_actual_version_and_python() -> None:
     assert f"Python: {sys.version.split()[0]}" in output
     assert "Authorized Security Testing Only" in output
     assert "S N I   S C A N N E R" in output
+    assert "powered by aachbaro__plx" in output
 
 
 def test_display_state_uses_real_event_order_and_completion() -> None:
