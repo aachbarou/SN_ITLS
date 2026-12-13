@@ -1,8 +1,7 @@
 # SN_ITLS — SNI Scanner
 
 **SN_ITLS** is a network connectivity and CDN intelligence toolkit for DNS,
-TCP, TLS/SNI, HTTP, ASN, Cloudflare, passive hostname discovery, and Maroc
-Telecom `*6` diagnostics. It is authored and maintained by **aachbaro__plx**.
+TCP, TLS/SNI, HTTP, ASN, Cloudflare, passive hostname discovery, .... by **aachbaro__plx**.
 
 Version 2 keeps the original Bash scanner (`sni-scanner.sh`) and its CLI intact,
 and adds a modular Python implementation under `sni_scanner/` with the
@@ -157,8 +156,6 @@ python3 scanner.py http -d example.com
 # Full analysis
 python3 scanner.py full -f targets.txt
 
-# Maroc Telecom *6 diagnostic mode
-python3 scanner.py iam -f targets.txt
 
 # Export JSON or HTML
 python3 scanner.py full -f targets.txt --format json --output reports/full.json
@@ -188,7 +185,6 @@ the menu:
 [5] TCP Port Scanner
 [6] HTTP Analyzer
 [7] Passive Hostname Discovery
-[8] Maroc Telecom *6 Diagnostics
 [9] View Configuration
 [0] Exit
 ```
@@ -473,51 +469,6 @@ Hostname states:
 
 Discovered hosts are not labeled reachable until verification succeeds.
 
-## Maroc Telecom `*6` Diagnostic Mode
-
-The `iam` command is an observational diagnostic mode. It does **not** claim
-that a destination is zero-rated or included in `*6`. It also does not tunnel
-traffic, spoof SNI to bypass subscription restrictions, or provide proxy
-functionality.
-
-Because the subscription interface changes on the user's device, the practical
-workflow is manual:
-
-1. Connect through the normal internet profile.
-2. Run and save a baseline report.
-3. Switch the device/interface to the Maroc Telecom `*6` subscription profile.
-4. Run the current report with the same targets and options.
-5. Compare the two JSON reports.
-
-```bash
-# Baseline on the normal connection
-python3 scanner.py full -f targets.txt \
-  --format json --output reports/normal.json
-
-# After manually switching to the *6 subscription interface
-python3 scanner.py iam -f targets.txt \
-  --profile subscription \
-  --baseline reports/normal.json \
-  --format json --output reports/subscription.json
-```
-
-Identical results between the two profiles are acceptable. They simply mean no
-observable reachability difference was detected during that test. Network
-conditions, CDN address changes, DNS caching, and transient filtering can all
-affect results. Only authoritative operator evidence can establish `*6`
-inclusion or billing behavior.
-
-Comparison classifications:
-
-- `reachable_in_both`
-- `reachable_only_in_current_profile`
-- `reachable_only_in_baseline_profile`
-- `unreachable_in_both`
-- `inconclusive`
-
-Every report sets `zero_rating_assessment` to `not_assessed` and
-`conclusive` to `false`.
-
 ## Reports
 
 ```bash
@@ -622,7 +573,6 @@ docker run --rm -it sni-scanner python3 scanner.py full -d example.com --format 
   with `--follow-redirects all`.
 - Cloudflare range verification requires network access to Cloudflare's public
   range endpoints; stale cached data is labeled in the report.
-- Maroc Telecom `*6` results are observational. Identical or differing
   reachability results do not prove zero-rating, inclusion, or billing status.
 - The live dashboard reflects scanner events, not packet captures or router
   telemetry. Events already received remain visible after Ctrl+C, but a partial
