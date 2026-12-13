@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sni-scanner"
+version = "2.0.0"
+description = "Network connectivity and CDN intelligence toolkit"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["dnspython>=2.6,<3", "rich>=13.7,<15"]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<9"]
+
+[project.scripts]
+sni-scanner = "sni_scanner.cli:main"
+
+[tool.setuptools]
+packages = ["sni_scanner", "sni_scanner.ui"]

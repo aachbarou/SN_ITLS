@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>sni-scanner report - 2026-12-13T12:56:38+00:00</title>
+<style>
+:root { color-scheme: light dark; }
+body { font-family: system-ui, -apple-system, Segoe UI, sans-serif; margin: 0; padding: 2rem; line-height: 1.45; background: #f6f7f9; color: #1b1f24; }
+main { max-width: 1400px; margin: 0 auto; }
+h1, h2, h3 { margin-bottom: .4rem; }
+h2 { margin-top: 2rem; border-bottom: 1px solid #ccd2da; padding-bottom: .3rem; }
+.muted { color: #667085; font-weight: normal; font-size: .8em; }
+.cards { display: flex; flex-wrap: wrap; gap: .75rem; margin: 1rem 0; }
+.card { background: white; border: 1px solid #d8dee7; border-radius: 10px; padding: .75rem 1rem; min-width: 140px; }
+.card .value { font-size: 1.5rem; font-weight: 700; }
+.card .label { color: #667085; text-transform: capitalize; }
+section.target, section { background: white; border: 1px solid #d8dee7; border-radius: 12px; padding: 1rem 1.25rem; margin: 1rem 0; }
+table { border-collapse: collapse; width: 100%; margin: .75rem 0 1.25rem; display: block; overflow-x: auto; }
+th, td { border: 1px solid #d8dee7; padding: .4rem .55rem; text-align: left; vertical-align: top; font-size: .9rem; }
+th { background: #eef1f5; }
+.badge { padding: .15rem .5rem; border-radius: 99px; font-weight: 600; }
+.badge.reachable { background: #d9f7e4; color: #095a2b; }
+.badge.unreachable { background: #ffe2e2; color: #8a1d1d; }
+.badge.inconclusive { background: #fff1cc; color: #6d4b00; }
+.warning { background: #fff1cc; border-left: 4px solid #d69e00; padding: .75rem 1rem; }
+footer { color: #667085; margin-top: 2rem; font-size: .85rem; }
+@media (prefers-color-scheme: dark) {
+  body { background: #111418; color: #e6e9ee; }
+  .card, section.target, section { background: #1a1f26; border-color: #303743; }
+  th { background: #242b34; }
+  th, td { border-color: #303743; }
+  .badge.reachable { background: #123c26; color: #93e6b3; }
+  .badge.unreachable { background: #4a1e1e; color: #ffb3b3; }
+  .badge.inconclusive { background: #4a3a12; color: #ffd98a; }
+}
+</style>
+</head>
+<body>
+<main>
+<h1>sni-scanner <span class="muted">v2.0.0</span></h1>
+<p>Generated 2026-12-13T12:56:38+00:00 · Command full</p>
+<div class="cards"><div class="card"><div class="value">1</div><div class="label">targets</div></div><div class="card"><div class="value">1</div><div class="label">reachable</div></div><div class="card"><div class="value">0</div><div class="label">unreachable</div></div><div class="card"><div class="value">0</div><div class="label">inconclusive</div></div><div class="card"><div class="value">1</div><div class="label">dns resolved targets</div></div><div class="card"><div class="value">1</div><div class="label">cdn detected targets</div></div><div class="card"><div class="value">12</div><div class="label">open tcp endpoints</div></div><div class="card"><div class="value">1</div><div class="label">tls success targets</div></div><div class="card"><div class="value">1</div><div class="label">http success targets</div></div><div class="card"><div class="value">0</div><div class="label">discovered hostnames</div></div><div class="card"><div class="value">0</div><div class="label">reachable discovered hostnames</div></div></div>
+<section class="target"><h2>example.com <span class="muted">(domain)</span></h2>
+<p><strong>Conclusion:</strong> <span class="badge reachable">reachable</span></p>
+<p><strong>Resolved IPv4:</strong> 104.20.23.154, 172.66.147.243<br><strong>Resolved IPv6:</strong> 2606:4700:10::6814:179a, 2606:4700:10::ac42:93f3</p>
+<h3>DNS</h3>
+<table><thead><tr><th>Type</th><th>Value</th><th>TTL</th><th>Resolver</th><th>Elapsed ms</th></tr></thead><tbody><tr><td>A</td><td>104.20.23.154</td><td>155</td><td>system</td><td>25.112</td></tr>
+<tr><td>A</td><td>172.66.147.243</td><td>155</td><td>system</td><td>25.112</td></tr>
+<tr><td>AAAA</td><td>2606:4700:10::6814:179a</td><td>155</td><td>system</td><td>7.31</td></tr>
+<tr><td>AAAA</td><td>2606:4700:10::ac42:93f3</td><td>155</td><td>system</td><td>7.31</td></tr>
+<tr><td>NS</td><td>elliott.ns.cloudflare.com</td><td>21600</td><td>system</td><td>216.601</td></tr>
+<tr><td>NS</td><td>hera.ns.cloudflare.com</td><td>21600</td><td>system</td><td>216.601</td></tr>
+<tr><td>MX</td><td>0 .</td><td>49</td><td>system</td><td>103.142</td></tr></tbody></table>
+<h3>ASN / allocation</h3>
+<table><thead><tr><th>IP</th><th>ASNs</th><th>Prefix</th><th>Country</th><th>Registry</th><th>Allocated</th><th>Name</th><th>RDAP</th></tr></thead><tbody><tr><td>104.20.23.154</td><td>13335</td><td>104.20.16.0/20</td><td>US</td><td>arin</td><td>2014-03-28</td><td>CLOUDFLARENET - Cloudflare, Inc., US</td><td>{&quot;country&quot;: null, &quot;end_address&quot;: &quot;104.31.255.255&quot;, &quot;handle&quot;: &quot;NET-104-16-0-0-1&quot;, &quot;name&quot;: &quot;CLOUDFLARENET&quot;, &quot;orgs&quot;: [&quot;Cloudflare, Inc.&quot;, &quot;Abuse&quot;, &quot;NOC&quot;, &quot;Admin&quot;], &quot;start_address&quot;: &quot;104.16.0.0&quot;, &quot;url&quot;: &quot;https://rdap.org/ip/104.20.23.154&quot;}</td></tr>
+<tr><td>172.66.147.243</td><td>13335</td><td>172.66.144.0/20</td><td>US</td><td>arin</td><td>2015-02-25</td><td>CLOUDFLARENET - Cloudflare, Inc., US</td><td>{&quot;country&quot;: null, &quot;end_address&quot;: &quot;172.71.255.255&quot;, &quot;handle&quot;: &quot;NET-172-64-0-0-1&quot;, &quot;name&quot;: &quot;CLOUDFLARENET&quot;, &quot;orgs&quot;: [&quot;Cloudflare, Inc.&quot;, &quot;Abuse&quot;, &quot;NOC&quot;, &quot;Admin&quot;], &quot;start_address&quot;: &quot;172.64.0.0&quot;, &quot;url&quot;: &quot;https://rdap.org/ip/172.66.147.243&quot;}</td></tr>
+<tr><td>2606:4700:10::6814:179a</td><td>13335</td><td>2606:4700:10::/44</td><td>US</td><td>arin</td><td>2011-11-01</td><td>CLOUDFLARENET - Cloudflare, Inc., US</td><td>{&quot;country&quot;: null, &quot;end_address&quot;: &quot;2606:4700:ffff:ffff:ffff:ffff:ffff:ffff&quot;, &quot;handle&quot;: &quot;NET6-2606-4700-1&quot;, &quot;name&quot;: &quot;CLOUDFLARENET&quot;, &quot;orgs&quot;: [&quot;Cloudflare, Inc.&quot;, &quot;Abuse&quot;, &quot;NOC&quot;, &quot;Admin&quot;], &quot;start_address&quot;: &quot;2606:4700::&quot;, &quot;url&quot;: &quot;https://rdap.org/ip/2606:4700:10::6814:179a&quot;}</td></tr>
+<tr><td>2606:4700:10::ac42:93f3</td><td>13335</td><td>2606:4700:10::/44</td><td>US</td><td>arin</td><td>2011-11-01</td><td>CLOUDFLARENET - Cloudflare, Inc., US</td><td>{&quot;country&quot;: null, &quot;end_address&quot;: &quot;2606:4700:ffff:ffff:ffff:ffff:ffff:ffff&quot;, &quot;handle&quot;: &quot;NET6-2606-4700-1&quot;, &quot;name&quot;: &quot;CLOUDFLARENET&quot;, &quot;orgs&quot;: [&quot;Cloudflare, Inc.&quot;, &quot;Abuse&quot;, &quot;NOC&quot;, &quot;Admin&quot;], &quot;start_address&quot;: &quot;2606:4700::&quot;, &quot;url&quot;: &quot;https://rdap.org/ip/2606:4700:10::ac42:93f3&quot;}</td></tr></tbody></table>
+<h3>TCP ports</h3>
+<table><thead><tr><th>IP</th><th>Port</th><th>Status</th><th>Latency ms</th><th>Error</th></tr></thead><tbody><tr><td>104.20.23.154</td><td>443</td><td>open</td><td>5.728</td><td></td></tr>
+<tr><td>104.20.23.154</td><td>2053</td><td>open</td><td>5.373</td><td></td></tr>
+<tr><td>104.20.23.154</td><td>2083</td><td>open</td><td>5.213</td><td></td></tr>
+<tr><td>104.20.23.154</td><td>2087</td><td>open</td><td>5.213</td><td></td></tr>
+<tr><td>104.20.23.154</td><td>2096</td><td>open</td><td>4.831</td><td></td></tr>
+<tr><td>104.20.23.154</td><td>8443</td><td>open</td><td>4.987</td><td></td></tr>
+<tr><td>172.66.147.243</td><td>443</td><td>open</td><td>4.884</td><td></td></tr>
+<tr><td>172.66.147.243</td><td>2053</td><td>open</td><td>4.75</td><td></td></tr>
+<tr><td>172.66.147.243</td><td>2083</td><td>open</td><td>5.661</td><td></td></tr>
+<tr><td>172.66.147.243</td><td>2087</td><td>open</td><td>5.515</td><td></td></tr>
+<tr><td>172.66.147.243</td><td>2096</td><td>open</td><td>5.222</td><td></td></tr>
+<tr><td>172.66.147.243</td><td>8443</td><td>open</td><td>5.529</td><td></td></tr>
+<tr><td>2606:4700:10::6814:179a</td><td>443</td><td>filtered</td><td>0.377</td><td>Network is unreachable</td></tr>
+<tr><td>2606:4700:10::6814:179a</td><td>2053</td><td>filtered</td><td>0.063</td><td>Network is unreachable</td></tr>
+<tr><td>2606:4700:10::6814:179a</td><td>2083</td><td>filtered</td><td>0.07</td><td>Network is unreachable</td></tr>
+<tr><td>2606:4700:10::6814:179a</td><td>2087</td><td>filtered</td><td>0.042</td><td>Network is unreachable</td></tr>
+<tr><td>2606:4700:10::6814:179a</td><td>2096</td><td>filtered</td><td>0.094</td><td>Network is unreachable</td></tr>
+<tr><td>2606:4700:10::6814:179a</td><td>8443</td><td>filtered</td><td>0.035</td><td>Network is unreachable</td></tr>
+<tr><td>2606:4700:10::ac42:93f3</td><td>443</td><td>filtered</td><td>0.039</td><td>Network is unreachable</td></tr>
+<tr><td>2606:4700:10::ac42:93f3</td><td>2053</td><td>filtered</td><td>0.059</td><td>Network is unreachable</td></tr>
+<tr><td>2606:4700:10::ac42:93f3</td><td>2083</td><td>filtered</td><td>0.137</td><td>Network is unreachable</td></tr>
+<tr><td>2606:4700:10::ac42:93f3</td><td>2087</td><td>filtered</td><td>0.086</td><td>Network is unreachable</td></tr>
+<tr><td>2606:4700:10::ac42:93f3</td><td>2096</td><td>filtered</td><td>0.177</td><td>Network is unreachable</td></tr>
+<tr><td>2606:4700:10::ac42:93f3</td><td>8443</td><td>filtered</td><td>0.164</td><td>Network is unreachable</td></tr></tbody></table>
+<h3>TLS / SNI</h3>
+<table><thead><tr><th>Endpoint</th><th>SNI</th><th>Success</th><th>TLS</th><th>Cipher</th><th>Verified</th><th>Hostname match</th><th>Handshake ms</th><th>Subject</th><th>Issuer</th><th>SANs</th><th>Not after</th><th>Detail</th></tr></thead><tbody><tr><td>104.20.23.154:443</td><td>example.com</td><td>True</td><td>TLSv1.3</td><td>TLS_AES_256_GCM_SHA384</td><td>True</td><td>True</td><td>599.498</td><td>commonName=example.com</td><td>countryName=US, organizationName=SSL Corporation, commonName=Cloudflare TLS Issuing ECC CA 3</td><td>DNS:example.com; DNS:*.example.com</td><td>2027-02-22T23:53:08+00:00</td><td></td></tr>
+<tr><td>172.66.147.243:443</td><td>example.com</td><td>True</td><td>TLSv1.3</td><td>TLS_AES_256_GCM_SHA384</td><td>True</td><td>True</td><td>505.428</td><td>commonName=example.com</td><td>countryName=US, organizationName=SSL Corporation, commonName=Cloudflare TLS Issuing ECC CA 3</td><td>DNS:example.com; DNS:*.example.com</td><td>2027-02-22T23:53:08+00:00</td><td></td></tr>
+<tr><td>2606:4700:10::6814:179a:443</td><td>example.com</td><td>False</td><td></td><td></td><td>False</td><td></td><td></td><td></td><td></td><td></td><td></td><td>[Errno 101] Network is unreachable</td></tr>
+<tr><td>2606:4700:10::ac42:93f3:443</td><td>example.com</td><td>False</td><td></td><td></td><td>False</td><td></td><td></td><td></td><td></td><td></td><td></td><td>[Errno 101] Network is unreachable</td></tr></tbody></table>
+<h3>HTTP</h3>
+<table><thead><tr><th>URL</th><th>Status</th><th>Server</th><th>TLS verified</th><th>Response ms</th><th>Redirects</th><th>Error</th></tr></thead><tbody><tr><td>https://example.com/</td><td>200</td><td>cloudflare</td><td>True</td><td>671.515</td><td>200:https://example.com/</td><td></td></tr>
+<tr><td>http://example.com/</td><td>200</td><td>cloudflare</td><td></td><td>486.166</td><td>200:http://example.com/</td><td></td></tr></tbody></table>
+<h3>CDN identification</h3>
+<p><strong>Provider:</strong> Cloudflare (detected=True, confidence=high 1.00)</p>
+<table><thead><tr><th>Method</th><th>Weight</th><th>Strong</th><th>Evidence</th></tr></thead><tbody><tr><td>dns_ns</td><td>0.15</td><td>False</td><td>authoritative NS suffix matches ns.cloudflare.com (elliott.ns.cloudflare.com)</td></tr>
+<tr><td>dns_ns</td><td>0.15</td><td>False</td><td>authoritative NS suffix matches ns.cloudflare.com (hera.ns.cloudflare.com)</td></tr>
+<tr><td>http_header</td><td>0.50</td><td>True</td><td>HTTP Server header reports Cloudflare (server: cloudflare)</td></tr>
+<tr><td>http_header</td><td>0.30</td><td>True</td><td>HTTP header cf-cache-status is present (cf-cache-status: HIT)</td></tr>
+<tr><td>http_header</td><td>0.60</td><td>True</td><td>HTTP header cf-ray is present (cf-ray: a6952144983cbb58-CDG)</td></tr>
+<tr><td>http_header</td><td>0.60</td><td>True</td><td>HTTP header cf-ray is present (cf-ray: a69521477a3b4fe6-CDG)</td></tr>
+<tr><td>asn</td><td>0.20</td><td>False</td><td>IP 104.20.23.154 originated by AS13335 (CLOUDFLARENET - Cloudflare, Inc., US)</td></tr>
+<tr><td>asn</td><td>0.20</td><td>False</td><td>IP 172.66.147.243 originated by AS13335 (CLOUDFLARENET - Cloudflare, Inc., US)</td></tr>
+<tr><td>asn</td><td>0.20</td><td>False</td><td>IP 2606:4700:10::6814:179a originated by AS13335 (CLOUDFLARENET - Cloudflare, Inc., US)</td></tr>
+<tr><td>asn</td><td>0.20</td><td>False</td><td>IP 2606:4700:10::ac42:93f3 originated by AS13335 (CLOUDFLARENET - Cloudflare, Inc., US)</td></tr>
+<tr><td>rdap</td><td>0.20</td><td>False</td><td>certificate issuer contains cloudflare (cloudflarenet net-104-16-0-0-1 cloudflare, inc. abuse noc admin)</td></tr>
+<tr><td>rdap</td><td>0.20</td><td>False</td><td>certificate issuer contains cloudflare (cloudflarenet net-172-64-0-0-1 cloudflare, inc. abuse noc admin)</td></tr>
+<tr><td>rdap</td><td>0.20</td><td>False</td><td>certificate issuer contains cloudflare (cloudflarenet net6-2606-4700-1 cloudflare, inc. abuse noc admin)</td></tr>
+<tr><td>official_ip_range</td><td>0.15</td><td>False</td><td>IP 104.20.23.154 is within Cloudflare&#x27;s official published ranges; this alone is not proof of hosting</td></tr>
+<tr><td>official_ip_range</td><td>0.15</td><td>False</td><td>IP 172.66.147.243 is within Cloudflare&#x27;s official published ranges; this alone is not proof of hosting</td></tr>
+<tr><td>official_ip_range</td><td>0.15</td><td>False</td><td>IP 2606:4700:10::6814:179a is within Cloudflare&#x27;s official published ranges; this alone is not proof of hosting</td></tr>
+<tr><td>official_ip_range</td><td>0.15</td><td>False</td><td>IP 2606:4700:10::ac42:93f3 is within Cloudflare&#x27;s official published ranges; this alone is not proof of hosting</td></tr></tbody></table>
+<p><strong>Cloudflare:</strong> {&quot;asn_cloudflare&quot;: true, &quot;ip_in_official_ranges&quot;: {&quot;104.20.23.154&quot;: true, &quot;172.66.147.243&quot;: true, &quot;2606:4700:10::6814:179a&quot;: true, &quot;2606:4700:10::ac42:93f3&quot;: true}, &quot;any_ip_in_official_ranges&quot;: true, &quot;cname_cloudflare&quot;: false, &quot;ns_cloudflare&quot;: true, &quot;http_header_cloudflare&quot;: true, &quot;tls_handshake_ok&quot;: true, &quot;range_source&quot;: [&quot;https://www.cloudflare.com/ips-v4&quot;, &quot;https://www.cloudflare.com/ips-v6&quot;], &quot;range_fetched_at&quot;: &quot;2026-12-13T10:23:17+00:00&quot;, &quot;range_cache_stale&quot;: false, &quot;range_errors&quot;: [], &quot;notes&quot;: []}</p>
+</section>
+
+
+<section><h2>Disclaimers</h2><ul><li>CDN identification is based on multiple public signals and confidence scoring. An IP address, ASN, or official IP range membership alone is not proof that a domain is hosted by a given CDN.</li></ul></section>
+
+<footer>Generated by sni-scanner. Treat reachability results as observations, not billing or authorization proof.</footer>
+</main>
+</body>
+</html>

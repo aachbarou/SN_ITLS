@@ -1,0 +1,1041 @@
+{
+  "command": "full",
+  "generated_at": "2026-12-13T12:56:29+00:00",
+  "targets": [
+    {
+      "target": "example.com",
+      "target_type": "domain",
+      "timestamp": "2026-12-13T12:56:21+00:00",
+      "resolved_ips": {
+        "ipv4": [
+          "172.66.147.243",
+          "104.20.23.154"
+        ],
+        "ipv6": [
+          "2606:4700:10::ac42:93f3",
+          "2606:4700:10::6814:179a"
+        ]
+      },
+      "dns": {
+        "hostname": "example.com",
+        "resolvers": [
+          "system"
+        ],
+        "queries": [
+          {
+            "resolver": "system",
+            "record_type": "A",
+            "status": "ok",
+            "elapsed_ms": 9.476,
+            "records": [
+              {
+                "name": "example.com",
+                "record_type": "A",
+                "value": "172.66.147.243",
+                "ttl": 169,
+                "resolver": "system",
+                "elapsed_ms": 9.476
+              },
+              {
+                "name": "example.com",
+                "record_type": "A",
+                "value": "104.20.23.154",
+                "ttl": 169,
+                "resolver": "system",
+                "elapsed_ms": 9.476
+              }
+            ],
+            "error": null
+          },
+          {
+            "resolver": "system",
+            "record_type": "AAAA",
+            "status": "ok",
+            "elapsed_ms": 6.474,
+            "records": [
+              {
+                "name": "example.com",
+                "record_type": "AAAA",
+                "value": "2606:4700:10::ac42:93f3",
+                "ttl": 169,
+                "resolver": "system",
+                "elapsed_ms": 6.474
+              },
+              {
+                "name": "example.com",
+                "record_type": "AAAA",
+                "value": "2606:4700:10::6814:179a",
+                "ttl": 169,
+                "resolver": "system",
+                "elapsed_ms": 6.474
+              }
+            ],
+            "error": null
+          },
+          {
+            "resolver": "system",
+            "record_type": "CNAME",
+            "status": "no_answer",
+            "elapsed_ms": 266.457,
+            "records": [],
+            "error": null
+          },
+          {
+            "resolver": "system",
+            "record_type": "NS",
+            "status": "ok",
+            "elapsed_ms": 237.355,
+            "records": [
+              {
+                "name": "example.com",
+                "record_type": "NS",
+                "value": "hera.ns.cloudflare.com",
+                "ttl": 12594,
+                "resolver": "system",
+                "elapsed_ms": 237.355
+              },
+              {
+                "name": "example.com",
+                "record_type": "NS",
+                "value": "elliott.ns.cloudflare.com",
+                "ttl": 12594,
+                "resolver": "system",
+                "elapsed_ms": 237.355
+              }
+            ],
+            "error": null
+          },
+          {
+            "resolver": "system",
+            "record_type": "MX",
+            "status": "ok",
+            "elapsed_ms": 292.599,
+            "records": [
+              {
+                "name": "example.com",
+                "record_type": "MX",
+                "value": "0 .",
+                "ttl": 300,
+                "resolver": "system",
+                "elapsed_ms": 292.599
+              }
+            ],
+            "error": null
+          }
+        ],
+        "records": [
+          {
+            "name": "example.com",
+            "record_type": "A",
+            "value": "172.66.147.243",
+            "ttl": 169,
+            "resolver": "system",
+            "elapsed_ms": 9.476
+          },
+          {
+            "name": "example.com",
+            "record_type": "A",
+            "value": "104.20.23.154",
+            "ttl": 169,
+            "resolver": "system",
+            "elapsed_ms": 9.476
+          },
+          {
+            "name": "example.com",
+            "record_type": "AAAA",
+            "value": "2606:4700:10::ac42:93f3",
+            "ttl": 169,
+            "resolver": "system",
+            "elapsed_ms": 6.474
+          },
+          {
+            "name": "example.com",
+            "record_type": "AAAA",
+            "value": "2606:4700:10::6814:179a",
+            "ttl": 169,
+            "resolver": "system",
+            "elapsed_ms": 6.474
+          },
+          {
+            "name": "example.com",
+            "record_type": "NS",
+            "value": "hera.ns.cloudflare.com",
+            "ttl": 12594,
+            "resolver": "system",
+            "elapsed_ms": 237.355
+          },
+          {
+            "name": "example.com",
+            "record_type": "NS",
+            "value": "elliott.ns.cloudflare.com",
+            "ttl": 12594,
+            "resolver": "system",
+            "elapsed_ms": 237.355
+          },
+          {
+            "name": "example.com",
+            "record_type": "MX",
+            "value": "0 .",
+            "ttl": 300,
+            "resolver": "system",
+            "elapsed_ms": 292.599
+          }
+        ],
+        "ipv4": [
+          "172.66.147.243",
+          "104.20.23.154"
+        ],
+        "ipv6": [
+          "2606:4700:10::ac42:93f3",
+          "2606:4700:10::6814:179a"
+        ],
+        "cnames": [],
+        "ns": [
+          "hera.ns.cloudflare.com",
+          "elliott.ns.cloudflare.com"
+        ],
+        "mx": [
+          "0 ."
+        ],
+        "errors": [],
+        "total_elapsed_ms": 812.969,
+        "note": null
+      },
+      "asn": [
+        {
+          "ip": "172.66.147.243",
+          "asns": [
+            "13335"
+          ],
+          "prefix": "172.66.144.0/20",
+          "country": "US",
+          "registry": "arin",
+          "allocated": "2015-02-25",
+          "as_name": "CLOUDFLARENET - Cloudflare, Inc., US",
+          "raw": "['13335'] | 172.66.144.0/20 | US | arin | 2015-02-25",
+          "rdap": {
+            "country": null,
+            "end_address": "172.71.255.255",
+            "handle": "NET-172-64-0-0-1",
+            "name": "CLOUDFLARENET",
+            "orgs": [
+              "Cloudflare, Inc.",
+              "Abuse",
+              "NOC",
+              "Admin"
+            ],
+            "start_address": "172.64.0.0",
+            "url": "https://rdap.org/ip/172.66.147.243"
+          },
+          "error": null
+        },
+        {
+          "ip": "104.20.23.154",
+          "asns": [
+            "13335"
+          ],
+          "prefix": "104.20.16.0/20",
+          "country": "US",
+          "registry": "arin",
+          "allocated": "2014-03-28",
+          "as_name": "CLOUDFLARENET - Cloudflare, Inc., US",
+          "raw": "['13335'] | 104.20.16.0/20 | US | arin | 2014-03-28",
+          "rdap": {
+            "name": "CLOUDFLARENET",
+            "handle": "NET-104-16-0-0-1",
+            "start_address": "104.16.0.0",
+            "end_address": "104.31.255.255",
+            "country": null,
+            "orgs": [
+              "Cloudflare, Inc.",
+              "Abuse",
+              "NOC",
+              "Admin"
+            ],
+            "url": "https://rdap.org/ip/104.20.23.154"
+          },
+          "error": null
+        },
+        {
+          "ip": "2606:4700:10::ac42:93f3",
+          "asns": [
+            "13335"
+          ],
+          "prefix": "2606:4700:10::/44",
+          "country": "US",
+          "registry": "arin",
+          "allocated": "2011-11-01",
+          "as_name": "CLOUDFLARENET - Cloudflare, Inc., US",
+          "raw": "['13335'] | 2606:4700:10::/44 | US | arin | 2011-11-01",
+          "rdap": {
+            "country": null,
+            "end_address": "2606:4700:ffff:ffff:ffff:ffff:ffff:ffff",
+            "handle": "NET6-2606-4700-1",
+            "name": "CLOUDFLARENET",
+            "orgs": [
+              "Cloudflare, Inc.",
+              "Abuse",
+              "NOC",
+              "Admin"
+            ],
+            "start_address": "2606:4700::",
+            "url": "https://rdap.org/ip/2606:4700:10::ac42:93f3"
+          },
+          "error": null
+        },
+        {
+          "ip": "2606:4700:10::6814:179a",
+          "asns": [
+            "13335"
+          ],
+          "prefix": "2606:4700:10::/44",
+          "country": "US",
+          "registry": "arin",
+          "allocated": "2011-11-01",
+          "as_name": "CLOUDFLARENET - Cloudflare, Inc., US",
+          "raw": "['13335'] | 2606:4700:10::/44 | US | arin | 2011-11-01",
+          "rdap": {
+            "name": "CLOUDFLARENET",
+            "handle": "NET6-2606-4700-1",
+            "start_address": "2606:4700::",
+            "end_address": "2606:4700:ffff:ffff:ffff:ffff:ffff:ffff",
+            "country": null,
+            "orgs": [
+              "Cloudflare, Inc.",
+              "Abuse",
+              "NOC",
+              "Admin"
+            ],
+            "url": "https://rdap.org/ip/2606:4700:10::6814:179a"
+          },
+          "error": null
+        }
+      ],
+      "ports": [
+        {
+          "ip": "172.66.147.243",
+          "port": 443,
+          "status": "open",
+          "latency_ms": 17.501,
+          "error": null,
+          "attempts": 1
+        },
+        {
+          "ip": "172.66.147.243",
+          "port": 2053,
+          "status": "open",
+          "latency_ms": 17.258,
+          "error": null,
+          "attempts": 1
+        },
+        {
+          "ip": "172.66.147.243",
+          "port": 2083,
+          "status": "open",
+          "latency_ms": 17.219,
+          "error": null,
+          "attempts": 1
+        },
+        {
+          "ip": "172.66.147.243",
+          "port": 2087,
+          "status": "open",
+          "latency_ms": 17.104,
+          "error": null,
+          "attempts": 1
+        },
+        {
+          "ip": "172.66.147.243",
+          "port": 2096,
+          "status": "open",
+          "latency_ms": 16.884,
+          "error": null,
+          "attempts": 1
+        },
+        {
+          "ip": "172.66.147.243",
+          "port": 8443,
+          "status": "open",
+          "latency_ms": 7.525,
+          "error": null,
+          "attempts": 1
+        },
+        {
+          "ip": "104.20.23.154",
+          "port": 443,
+          "status": "open",
+          "latency_ms": 7.036,
+          "error": null,
+          "attempts": 1
+        },
+        {
+          "ip": "104.20.23.154",
+          "port": 2053,
+          "status": "open",
+          "latency_ms": 6.449,
+          "error": null,
+          "attempts": 1
+        },
+        {
+          "ip": "104.20.23.154",
+          "port": 2083,
+          "status": "open",
+          "latency_ms": 6.043,
+          "error": null,
+          "attempts": 1
+        },
+        {
+          "ip": "104.20.23.154",
+          "port": 2087,
+          "status": "open",
+          "latency_ms": 5.806,
+          "error": null,
+          "attempts": 1
+        },
+        {
+          "ip": "104.20.23.154",
+          "port": 2096,
+          "status": "open",
+          "latency_ms": 5.283,
+          "error": null,
+          "attempts": 1
+        },
+        {
+          "ip": "104.20.23.154",
+          "port": 8443,
+          "status": "open",
+          "latency_ms": 5.94,
+          "error": null,
+          "attempts": 1
+        },
+        {
+          "ip": "2606:4700:10::ac42:93f3",
+          "port": 443,
+          "status": "filtered",
+          "latency_ms": 0.825,
+          "error": "Network is unreachable",
+          "attempts": 1
+        },
+        {
+          "ip": "2606:4700:10::ac42:93f3",
+          "port": 2053,
+          "status": "filtered",
+          "latency_ms": 0.142,
+          "error": "Network is unreachable",
+          "attempts": 1
+        },
+        {
+          "ip": "2606:4700:10::ac42:93f3",
+          "port": 2083,
+          "status": "filtered",
+          "latency_ms": 0.142,
+          "error": "Network is unreachable",
+          "attempts": 1
+        },
+        {
+          "ip": "2606:4700:10::ac42:93f3",
+          "port": 2087,
+          "status": "filtered",
+          "latency_ms": 0.08,
+          "error": "Network is unreachable",
+          "attempts": 1
+        },
+        {
+          "ip": "2606:4700:10::ac42:93f3",
+          "port": 2096,
+          "status": "filtered",
+          "latency_ms": 0.149,
+          "error": "Network is unreachable",
+          "attempts": 1
+        },
+        {
+          "ip": "2606:4700:10::ac42:93f3",
+          "port": 8443,
+          "status": "filtered",
+          "latency_ms": 0.049,
+          "error": "Network is unreachable",
+          "attempts": 1
+        },
+        {
+          "ip": "2606:4700:10::6814:179a",
+          "port": 443,
+          "status": "filtered",
+          "latency_ms": 0.104,
+          "error": "Network is unreachable",
+          "attempts": 1
+        },
+        {
+          "ip": "2606:4700:10::6814:179a",
+          "port": 2053,
+          "status": "filtered",
+          "latency_ms": 0.089,
+          "error": "Network is unreachable",
+          "attempts": 1
+        },
+        {
+          "ip": "2606:4700:10::6814:179a",
+          "port": 2083,
+          "status": "filtered",
+          "latency_ms": 0.088,
+          "error": "Network is unreachable",
+          "attempts": 1
+        },
+        {
+          "ip": "2606:4700:10::6814:179a",
+          "port": 2087,
+          "status": "filtered",
+          "latency_ms": 0.049,
+          "error": "Network is unreachable",
+          "attempts": 1
+        },
+        {
+          "ip": "2606:4700:10::6814:179a",
+          "port": 2096,
+          "status": "filtered",
+          "latency_ms": 0.092,
+          "error": "Network is unreachable",
+          "attempts": 1
+        },
+        {
+          "ip": "2606:4700:10::6814:179a",
+          "port": 8443,
+          "status": "filtered",
+          "latency_ms": 0.098,
+          "error": "Network is unreachable",
+          "attempts": 1
+        }
+      ],
+      "tested_ports": [
+        443,
+        2053,
+        2083,
+        2087,
+        2096,
+        8443
+      ],
+      "tcp_connectivity": {
+        "open": 12,
+        "closed": 0,
+        "filtered": 12,
+        "timeout": 0,
+        "error": 0,
+        "total": 24,
+        "min_open_latency_ms": 5.283,
+        "max_open_latency_ms": 17.501,
+        "reachable": true
+      },
+      "tls": [
+        {
+          "ip": "172.66.147.243",
+          "port": 443,
+          "sni": "example.com",
+          "success": true,
+          "tls_version": "TLSv1.3",
+          "cipher": "TLS_AES_256_GCM_SHA384",
+          "alpn": null,
+          "certificate": {
+            "subject": "commonName=example.com",
+            "issuer": "countryName=US, organizationName=SSL Corporation, commonName=Cloudflare TLS Issuing ECC CA 3",
+            "sans": [
+              "DNS:example.com",
+              "DNS:*.example.com"
+            ],
+            "not_before": "2026-11-24T23:48:34+00:00",
+            "not_after": "2027-02-22T23:53:08+00:00",
+            "serial": "77288510DF7E2B1D5B1EBC349A11DB61",
+            "version": 3,
+            "sha256": "56986996436e5efd8e9355479c92c97ac3a5c1d25699783239674cb44d0c5220",
+            "days_remaining": 71
+          },
+          "certificate_verified": true,
+          "verification_error": null,
+          "hostname_match": true,
+          "mismatch_reason": null,
+          "handshake_latency_ms": 469.845,
+          "requested_tls_version": "auto",
+          "error": null
+        },
+        {
+          "ip": "104.20.23.154",
+          "port": 443,
+          "sni": "example.com",
+          "success": true,
+          "tls_version": "TLSv1.3",
+          "cipher": "TLS_AES_256_GCM_SHA384",
+          "alpn": null,
+          "certificate": {
+            "subject": "commonName=example.com",
+            "issuer": "countryName=US, organizationName=SSL Corporation, commonName=Cloudflare TLS Issuing ECC CA 3",
+            "sans": [
+              "DNS:example.com",
+              "DNS:*.example.com"
+            ],
+            "not_before": "2026-11-24T23:48:34+00:00",
+            "not_after": "2027-02-22T23:53:08+00:00",
+            "serial": "77288510DF7E2B1D5B1EBC349A11DB61",
+            "version": 3,
+            "sha256": "56986996436e5efd8e9355479c92c97ac3a5c1d25699783239674cb44d0c5220",
+            "days_remaining": 71
+          },
+          "certificate_verified": true,
+          "verification_error": null,
+          "hostname_match": true,
+          "mismatch_reason": null,
+          "handshake_latency_ms": 541.809,
+          "requested_tls_version": "auto",
+          "error": null
+        },
+        {
+          "ip": "2606:4700:10::ac42:93f3",
+          "port": 443,
+          "sni": "example.com",
+          "success": false,
+          "tls_version": null,
+          "cipher": null,
+          "alpn": null,
+          "certificate": null,
+          "certificate_verified": false,
+          "verification_error": "[Errno 101] Network is unreachable",
+          "hostname_match": null,
+          "mismatch_reason": null,
+          "handshake_latency_ms": null,
+          "requested_tls_version": "auto",
+          "error": "OSError: [Errno 101] Network is unreachable"
+        },
+        {
+          "ip": "2606:4700:10::6814:179a",
+          "port": 443,
+          "sni": "example.com",
+          "success": false,
+          "tls_version": null,
+          "cipher": null,
+          "alpn": null,
+          "certificate": null,
+          "certificate_verified": false,
+          "verification_error": "[Errno 101] Network is unreachable",
+          "hostname_match": null,
+          "mismatch_reason": null,
+          "handshake_latency_ms": null,
+          "requested_tls_version": "auto",
+          "error": "OSError: [Errno 101] Network is unreachable"
+        }
+      ],
+      "http": [
+        {
+          "url": "https://example.com/",
+          "method": "GET",
+          "status_code": 200,
+          "reason": "OK",
+          "headers": {
+            "date": "Sun, 13 Dec 2026 12:56:28 GMT",
+            "content-type": "text/html; charset=utf-8",
+            "transfer-encoding": "chunked",
+            "connection": "close",
+            "server": "cloudflare",
+            "last-modified": "Sat, 12 Dec 2026 13:58:34 GMT",
+            "allow": "GET, HEAD",
+            "accept-ranges": "bytes",
+            "age": "8274",
+            "cf-cache-status": "HIT",
+            "cf-ray": "a695210919107f64-CDG",
+            "alt-svc": "h3=\":443\"; ma=86400"
+          },
+          "redirect_chain": [
+            {
+              "url": "https://example.com/",
+              "status_code": 200,
+              "location": null,
+              "followed": false,
+              "blocked_reason": null
+            }
+          ],
+          "server": "cloudflare",
+          "response_time_ms": 767.525,
+          "body_bytes": 577,
+          "tls_verified": true,
+          "tls_error": null,
+          "ip": "172.66.147.243",
+          "final_url": "https://example.com/",
+          "error": null
+        },
+        {
+          "url": "http://example.com/",
+          "method": "GET",
+          "status_code": 200,
+          "reason": "OK",
+          "headers": {
+            "date": "Sun, 13 Dec 2026 12:56:28 GMT",
+            "content-type": "text/html; charset=utf-8",
+            "transfer-encoding": "chunked",
+            "connection": "close",
+            "server": "cloudflare",
+            "last-modified": "Sat, 12 Dec 2026 13:58:34 GMT",
+            "allow": "GET, HEAD",
+            "accept-ranges": "bytes",
+            "age": "8016",
+            "cf-cache-status": "HIT",
+            "cf-ray": "a695210c495c232f-CDG",
+            "alt-svc": "h3=\":443\"; ma=86400"
+          },
+          "redirect_chain": [
+            {
+              "url": "http://example.com/",
+              "status_code": 200,
+              "location": null,
+              "followed": false,
+              "blocked_reason": null
+            }
+          ],
+          "server": "cloudflare",
+          "response_time_ms": 387.622,
+          "body_bytes": 577,
+          "tls_verified": null,
+          "tls_error": null,
+          "ip": "172.66.147.243",
+          "final_url": "http://example.com/",
+          "error": null
+        }
+      ],
+      "cdn": {
+        "provider": "Cloudflare",
+        "detected": true,
+        "confidence": 1.0,
+        "confidence_label": "high",
+        "methods": [
+          "asn",
+          "dns_ns",
+          "http_header",
+          "official_ip_range",
+          "rdap"
+        ],
+        "evidence": [
+          {
+            "provider": "Cloudflare",
+            "method": "dns_ns",
+            "weight": 0.15,
+            "evidence": "authoritative NS suffix matches ns.cloudflare.com (hera.ns.cloudflare.com)",
+            "strong": false
+          },
+          {
+            "provider": "Cloudflare",
+            "method": "dns_ns",
+            "weight": 0.15,
+            "evidence": "authoritative NS suffix matches ns.cloudflare.com (elliott.ns.cloudflare.com)",
+            "strong": false
+          },
+          {
+            "provider": "Cloudflare",
+            "method": "http_header",
+            "weight": 0.5,
+            "evidence": "HTTP Server header reports Cloudflare (server: cloudflare)",
+            "strong": true
+          },
+          {
+            "provider": "Cloudflare",
+            "method": "http_header",
+            "weight": 0.3,
+            "evidence": "HTTP header cf-cache-status is present (cf-cache-status: HIT)",
+            "strong": true
+          },
+          {
+            "provider": "Cloudflare",
+            "method": "http_header",
+            "weight": 0.6,
+            "evidence": "HTTP header cf-ray is present (cf-ray: a695210919107f64-CDG)",
+            "strong": true
+          },
+          {
+            "provider": "Cloudflare",
+            "method": "http_header",
+            "weight": 0.6,
+            "evidence": "HTTP header cf-ray is present (cf-ray: a695210c495c232f-CDG)",
+            "strong": true
+          },
+          {
+            "provider": "Cloudflare",
+            "method": "asn",
+            "weight": 0.2,
+            "evidence": "IP 172.66.147.243 originated by AS13335 (CLOUDFLARENET - Cloudflare, Inc., US)",
+            "strong": false
+          },
+          {
+            "provider": "Cloudflare",
+            "method": "asn",
+            "weight": 0.2,
+            "evidence": "IP 104.20.23.154 originated by AS13335 (CLOUDFLARENET - Cloudflare, Inc., US)",
+            "strong": false
+          },
+          {
+            "provider": "Cloudflare",
+            "method": "asn",
+            "weight": 0.2,
+            "evidence": "IP 2606:4700:10::ac42:93f3 originated by AS13335 (CLOUDFLARENET - Cloudflare, Inc., US)",
+            "strong": false
+          },
+          {
+            "provider": "Cloudflare",
+            "method": "asn",
+            "weight": 0.2,
+            "evidence": "IP 2606:4700:10::6814:179a originated by AS13335 (CLOUDFLARENET - Cloudflare, Inc., US)",
+            "strong": false
+          },
+          {
+            "provider": "Cloudflare",
+            "method": "rdap",
+            "weight": 0.2,
+            "evidence": "certificate issuer contains cloudflare (cloudflarenet net-172-64-0-0-1 cloudflare, inc. abuse noc admin)",
+            "strong": false
+          },
+          {
+            "provider": "Cloudflare",
+            "method": "rdap",
+            "weight": 0.2,
+            "evidence": "certificate issuer contains cloudflare (cloudflarenet net-104-16-0-0-1 cloudflare, inc. abuse noc admin)",
+            "strong": false
+          },
+          {
+            "provider": "Cloudflare",
+            "method": "rdap",
+            "weight": 0.2,
+            "evidence": "certificate issuer contains cloudflare (cloudflarenet net6-2606-4700-1 cloudflare, inc. abuse noc admin)",
+            "strong": false
+          },
+          {
+            "provider": "Cloudflare",
+            "method": "official_ip_range",
+            "weight": 0.15,
+            "evidence": "IP 172.66.147.243 is within Cloudflare's official published ranges; this alone is not proof of hosting",
+            "strong": false
+          },
+          {
+            "provider": "Cloudflare",
+            "method": "official_ip_range",
+            "weight": 0.15,
+            "evidence": "IP 104.20.23.154 is within Cloudflare's official published ranges; this alone is not proof of hosting",
+            "strong": false
+          },
+          {
+            "provider": "Cloudflare",
+            "method": "official_ip_range",
+            "weight": 0.15,
+            "evidence": "IP 2606:4700:10::ac42:93f3 is within Cloudflare's official published ranges; this alone is not proof of hosting",
+            "strong": false
+          },
+          {
+            "provider": "Cloudflare",
+            "method": "official_ip_range",
+            "weight": 0.15,
+            "evidence": "IP 2606:4700:10::6814:179a is within Cloudflare's official published ranges; this alone is not proof of hosting",
+            "strong": false
+          }
+        ],
+        "candidates": [
+          {
+            "provider": "Cloudflare",
+            "confidence": 1.0,
+            "confidence_label": "high",
+            "has_strong_signal": true,
+            "methods": [
+              "asn",
+              "dns_ns",
+              "http_header",
+              "official_ip_range",
+              "rdap"
+            ],
+            "evidence": [
+              {
+                "method": "dns_ns",
+                "weight": 0.15,
+                "evidence": "authoritative NS suffix matches ns.cloudflare.com (hera.ns.cloudflare.com)",
+                "strong": false
+              },
+              {
+                "method": "dns_ns",
+                "weight": 0.15,
+                "evidence": "authoritative NS suffix matches ns.cloudflare.com (elliott.ns.cloudflare.com)",
+                "strong": false
+              },
+              {
+                "method": "http_header",
+                "weight": 0.5,
+                "evidence": "HTTP Server header reports Cloudflare (server: cloudflare)",
+                "strong": true
+              },
+              {
+                "method": "http_header",
+                "weight": 0.3,
+                "evidence": "HTTP header cf-cache-status is present (cf-cache-status: HIT)",
+                "strong": true
+              },
+              {
+                "method": "http_header",
+                "weight": 0.6,
+                "evidence": "HTTP header cf-ray is present (cf-ray: a695210919107f64-CDG)",
+                "strong": true
+              },
+              {
+                "method": "http_header",
+                "weight": 0.6,
+                "evidence": "HTTP header cf-ray is present (cf-ray: a695210c495c232f-CDG)",
+                "strong": true
+              },
+              {
+                "method": "asn",
+                "weight": 0.2,
+                "evidence": "IP 172.66.147.243 originated by AS13335 (CLOUDFLARENET - Cloudflare, Inc., US)",
+                "strong": false
+              },
+              {
+                "method": "asn",
+                "weight": 0.2,
+                "evidence": "IP 104.20.23.154 originated by AS13335 (CLOUDFLARENET - Cloudflare, Inc., US)",
+                "strong": false
+              },
+              {
+                "method": "asn",
+                "weight": 0.2,
+                "evidence": "IP 2606:4700:10::ac42:93f3 originated by AS13335 (CLOUDFLARENET - Cloudflare, Inc., US)",
+                "strong": false
+              },
+              {
+                "method": "asn",
+                "weight": 0.2,
+                "evidence": "IP 2606:4700:10::6814:179a originated by AS13335 (CLOUDFLARENET - Cloudflare, Inc., US)",
+                "strong": false
+              },
+              {
+                "method": "rdap",
+                "weight": 0.2,
+                "evidence": "certificate issuer contains cloudflare (cloudflarenet net-172-64-0-0-1 cloudflare, inc. abuse noc admin)",
+                "strong": false
+              },
+              {
+                "method": "rdap",
+                "weight": 0.2,
+                "evidence": "certificate issuer contains cloudflare (cloudflarenet net-104-16-0-0-1 cloudflare, inc. abuse noc admin)",
+                "strong": false
+              },
+              {
+                "method": "rdap",
+                "weight": 0.2,
+                "evidence": "certificate issuer contains cloudflare (cloudflarenet net6-2606-4700-1 cloudflare, inc. abuse noc admin)",
+                "strong": false
+              },
+              {
+                "method": "official_ip_range",
+                "weight": 0.15,
+                "evidence": "IP 172.66.147.243 is within Cloudflare's official published ranges; this alone is not proof of hosting",
+                "strong": false
+              },
+              {
+                "method": "official_ip_range",
+                "weight": 0.15,
+                "evidence": "IP 104.20.23.154 is within Cloudflare's official published ranges; this alone is not proof of hosting",
+                "strong": false
+              },
+              {
+                "method": "official_ip_range",
+                "weight": 0.15,
+                "evidence": "IP 2606:4700:10::ac42:93f3 is within Cloudflare's official published ranges; this alone is not proof of hosting",
+                "strong": false
+              },
+              {
+                "method": "official_ip_range",
+                "weight": 0.15,
+                "evidence": "IP 2606:4700:10::6814:179a is within Cloudflare's official published ranges; this alone is not proof of hosting",
+                "strong": false
+              }
+            ]
+          }
+        ],
+        "cloudflare": {
+          "asn_cloudflare": true,
+          "ip_in_official_ranges": {
+            "172.66.147.243": true,
+            "104.20.23.154": true,
+            "2606:4700:10::ac42:93f3": true,
+            "2606:4700:10::6814:179a": true
+          },
+          "any_ip_in_official_ranges": true,
+          "cname_cloudflare": false,
+          "ns_cloudflare": true,
+          "http_header_cloudflare": true,
+          "tls_handshake_ok": true,
+          "range_source": [
+            "https://www.cloudflare.com/ips-v4",
+            "https://www.cloudflare.com/ips-v6"
+          ],
+          "range_fetched_at": "2026-12-13T10:23:17+00:00",
+          "range_cache_stale": false,
+          "range_errors": [],
+          "notes": []
+        },
+        "disclaimer": "CDN identification is based on multiple public signals and confidence scoring. An IP address, ASN, or official IP range membership alone is not proof that a domain is hosted by a given CDN.",
+        "notes": []
+      },
+      "sni_hostname": "example.com",
+      "latencies": {
+        "dns_ms": 812.969,
+        "tcp_min_open_ms": 5.283,
+        "tls_min_handshake_ms": 469.845,
+        "http_ms": 387.622
+      },
+      "detection_confidence": 1.0,
+      "diagnostic_conclusion": "reachable",
+      "notes": []
+    }
+  ],
+  "summary": {
+    "targets": 1,
+    "reachable": 1,
+    "unreachable": 0,
+    "inconclusive": 0,
+    "dns_resolved_targets": 1,
+    "cdn_detected_targets": 1,
+    "cdn_providers": {
+      "Cloudflare": 1
+    },
+    "open_tcp_endpoints": 12,
+    "tls_success_targets": 1,
+    "http_success_targets": 1,
+    "discovered_hostnames": 0,
+    "reachable_discovered_hostnames": 0
+  },
+  "discovery": [],
+  "iam": null,
+  "options": {
+    "ports": [
+      443,
+      2053,
+      2083,
+      2087,
+      2096,
+      8443
+    ],
+    "tcp_timeout": 5.0,
+    "dns_timeout": 3.0,
+    "http_timeout": 8.0,
+    "concurrency": 20,
+    "retries": 1,
+    "resolvers": [],
+    "max_ips": 4,
+    "tls_ports": [
+      443
+    ],
+    "tls_versions": [
+      "auto"
+    ],
+    "verify_tls": true,
+    "follow_redirects": "same-site",
+    "max_redirects": 5,
+    "rdap": true,
+    "ip_override": null,
+    "sni": null
+  },
+  "disclaimers": [
+    "CDN identification is based on multiple public signals and confidence scoring. An IP address, ASN, or official IP range membership alone is not proof that a domain is hosted by a given CDN."
+  ],
+  "errors": [],
+  "tool": "sni-scanner",
+  "version": "2.0.0"
+}
