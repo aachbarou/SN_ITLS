@@ -20,6 +20,7 @@ test = ["pytest>=8,<9"]
 
 [project.scripts]
 sni-scanner = "sni_scanner.cli:main"
+sni-tls-auditor = "sni_tls_auditor.cli:main"
 
 [tool.setuptools]
-packages = ["sni_scanner", "sni_scanner.ui"]
+packages = ["sni_scanner", "sni_scanner.ui", "sni_tls_auditor"]

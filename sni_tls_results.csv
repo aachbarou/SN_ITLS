@@ -1,0 +1,14 @@
+domain,sni_used,resolved_ip,tls_status,tls_version,response_code,timestamp
+facebook.com,facebook.com,179.60.195.36,success,TLSv1.3,301,2026-12-15T01:22:38.231273+00:00
+www.facebook.com,www.facebook.com,57.144.214.1,success,TLSv1.3,200,2026-12-15T01:22:39.584403+00:00
+instagram.com,instagram.com,179.60.195.174,success,TLSv1.3,301,2026-12-15T01:22:41.149078+00:00
+www.instagram.com,www.instagram.com,179.60.195.174,success,TLSv1.3,200,2026-12-15T01:22:42.057113+00:00
+whatsapp.com,whatsapp.com,179.60.195.51,success,TLSv1.3,302,2026-12-15T01:22:43.411827+00:00
+web.whatsapp.com,web.whatsapp.com,179.60.195.51,success,TLSv1.3,200,2026-12-15T01:22:44.249476+00:00
+whatsapp.net,whatsapp.net,179.60.195.51,success,TLSv1.3,302,2026-12-15T01:22:45.896509+00:00
+tiktok.com,tiktok.com,184.86.103.201,success,TLSv1.3,301,2026-12-15T01:22:47.710642+00:00
+www.tiktok.com,www.tiktok.com,95.101.27.167,success,TLSv1.3,200,2026-12-15T01:22:50.017218+00:00
+snapchat.com,snapchat.com,34.149.46.130,success,TLSv1.3,301,2026-12-15T01:22:51.632815+00:00
+www.snapchat.com,www.snapchat.com,34.149.46.130,success,TLSv1.3,200,2026-12-15T01:22:53.079193+00:00
+x.com,x.com,172.66.0.227,success,TLSv1.3,200,2026-12-15T01:22:55.090328+00:00
+twitter.com,twitter.com,162.159.140.229,success,TLSv1.3,301,2026-12-15T01:22:59.515658+00:00

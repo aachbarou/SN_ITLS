@@ -1,0 +1,11 @@
+"username  : listvpn.net-aachbaro3 
+password  : aachbaro3 
+hostname  : fr3.taskflowhub.org
+ip : 51.210.183.106"
+PPTP		1723
+Squid		8080, 8000
+Dropbear		442, 445, 179 and 701
+Stunnel		443 or 446
+Badvpn		7200, 7300 $ 7400
+How to use		"[Tutorial on android](https://youtu.be/ICGw5Qu0B0k ""How use pptp vpn on android"")"
+Expired on		Dec 15, to Dec 17, 2026

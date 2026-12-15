@@ -50,6 +50,10 @@ not represent third-party accreditation or legal registration.
 - TLS/SNI: real handshakes against an explicit IP with an explicit SNI
   hostname, certificate subject/SAN/issuer/validity, negotiated TLS version and
   cipher, chain verification, hostname mismatch detection, and TLS 1.2/1.3.
+- Standalone TLS/SNI auditor: single-target and batch HTTPS checks, custom SNI,
+  TLS version/cipher enumeration, certificate identity and chain diagnostics,
+  text/JSON reports, CSV batch output, timeouts, rate limiting, and an explicit
+  authorized-targets gate.
 - HTTP: HTTP and HTTPS checks, bounded redirects, status codes, response
   headers, server disclosure, response time, and TLS verification.
 - Reports: JSON, CSV, TXT, and self-contained HTML.
@@ -87,6 +91,13 @@ sni_scanner/
     summary.py                 end-of-scan summary from completed results
     explanations.py            optional educational module panels
     console.py                 Rich theme/console construction
+sni_tls_auditor/
+  cli.py                       single-target and batch CLI modes
+  batch.py                     targets.txt HTTPS checks and CSV output
+  probe.py                     TLS/SNI handshakes, validation, rate limiting
+  reporting.py                 JSON and human-readable audit reports
+  models.py                    typed audit report and finding structures
+docs/SNI_TLS_AUDITOR.md        auditor usage, CSV contract, legal guidance
 sni-scanner.sh                 preserved legacy Bash scanner
 tests/                         unit and gated integration tests
 examples/                      real generated JSON and HTML reports
@@ -554,6 +565,120 @@ docker run --rm -it sni-scanner
 # Python scanner
 docker run --rm -it sni-scanner python3 scanner.py full -d example.com --format text
 ```
+
+## TLS/SNI Auditor
+
+The repository also includes a standalone defensive auditor in
+`sni_tls_auditor/` for authorized lab and production checks. It uses only the
+Python standard library, requires an explicit `--authorized` acknowledgement,
+and sends real TLS handshakes only to the targets you provide.
+
+> **Authorized testing only.** Active TLS probes can trigger monitoring alerts
+> and may violate law or policy if used without permission. Test only systems
+> you own or are explicitly authorized to assess. The tool does not bypass
+> authentication or access controls. Replace the checked-in public domains in
+> `targets.txt` with authorized targets before running batch mode.
+
+### Auditor Features
+
+- **Single-target SNI audit:** test one host with one or more SNI values and an
+  optional baseline SNI.
+- **Batch HTTPS mode:** read one domain per line from `targets.txt` or
+  `--targets-file`, skip empty lines and `#` comments, and always connect on
+  port 443.
+- **Custom SNI:** apply one optional `--sni` value to every domain in batch
+  mode, or repeat `--sni` in single-target audit mode.
+- **TLS diagnostics:** enumerate TLS 1.0-1.3 support, enumerate locally
+  available TLS 1.2 cipher suites, collect the negotiated TLS version/cipher,
+  and record connect/handshake/total timing plus classified errors.
+- **Certificate checks:** report subject, issuer, SANs, validity window,
+  SHA-256 fingerprint, SNI/SAN or SNI/CN match, and trust-chain status.
+- **Routing findings:** compare SNI-dependent version support, handshake
+  behavior, and certificate fingerprints against a baseline SNI.
+- **Batch CSV output:** writes the exact columns
+  `domain,sni_used,resolved_ip,tls_status,tls_version,response_code,timestamp`.
+  Certificate subject is printed in the console summary.
+- **Audit reports:** human-readable text or JSON with a summary, per-SNI
+  results, findings, every probe, timing, errors, and limitations.
+- **Safety controls:** explicit `--authorized` gate, configurable `--timeout`,
+  and `--rate-limit` between probes/domains.
+
+### Batch CSV Format
+
+```text
+domain,sni_used,resolved_ip,tls_status,tls_version,response_code,timestamp
+```
+
+Example row:
+
+```text
+example.test,custom.example.test,192.0.2.10,success,TLSv1.3,200,2026-12-15T01:21:06.211239+00:00
+```
+
+Batch mode always uses port 443, applies `--timeout` and `--rate-limit`, and
+accepts at most one `--sni`. `--verify-tls` is disabled by default so lab or
+self-signed endpoints can still yield a certificate subject and HTTP status.
+The HTTP `Host` header remains the target domain, keeping the TLS SNI test
+separate from HTTP virtual-host routing.
+
+### Batch Usage
+
+```bash
+# Default: read targets.txt and write sni_tls_results.csv
+python3 -m sni_tls_auditor --authorized
+
+# Explicit input and output files
+python3 -m sni_tls_auditor --authorized \
+  --targets-file targets.txt --csv-output reports/tls-results.csv
+
+# Apply one custom SNI to every domain
+python3 -m sni_tls_auditor --authorized \
+  --targets-file targets.txt --sni custom.example.test \
+  --csv-output reports/custom-sni.csv
+
+# Verify certificate chains and hostnames during batch checks
+python3 -m sni_tls_auditor --authorized \
+  --targets-file targets.txt --verify-tls \
+  --csv-output reports/verified.csv
+```
+
+### Single-Target Usage
+
+```bash
+# Audit two SNI values against one authorized address
+python3 -m sni_tls_auditor --authorized --sni www.example.test \
+  --sni old.example.test --baseline-sni www.example.test \
+  --format json -o reports/tls-sni.json 192.0.2.10
+
+# Modern-only check with conservative pacing
+python3 -m sni_tls_auditor --authorized \
+  --tls-versions modern --no-cipher-scan --no-verify-chain \
+  --timeout 2 --rate-limit 2 example.test
+
+# Installed console entry point
+sni-tls-auditor --authorized --version
+```
+
+### Auditor Exit Codes
+
+- `0`: audit or batch completed; individual TLS handshakes may still have failed.
+- `2`: invalid input, missing `--authorized`, unreadable/empty targets file, or
+  the single-target audit `--fail-on` threshold was reached.
+- `1`: unexpected failure.
+- `130`: interrupted.
+
+Run the network-free auditor tests with:
+
+```bash
+.venv/bin/python -m pytest tests/test_sni_tls_auditor_batch.py \
+  tests/test_sni_tls_auditor_probe.py \
+  tests/test_sni_tls_auditor_reporting.py \
+  tests/test_sni_tls_auditor_cli.py -q
+```
+
+See [docs/SNI_TLS_AUDITOR.md](docs/SNI_TLS_AUDITOR.md) for the project
+structure, full usage, sample output, finding codes, tests, and legal/ethical
+guidance.
 
 ## Known Limitations
 
